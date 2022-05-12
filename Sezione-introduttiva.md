@@ -11,4 +11,4 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 **Links:**
 - GitHub repository: https://github.com/UniPitri/AuctiONline
 - Apiary: https://is23.docs.apiary.io/
-- Heroku: 
+- Heroku: https://auctionline-is2.herokuapp.com/
