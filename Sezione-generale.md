@@ -1,1 +1,0 @@
-**Product backlog:** https://docs.google.com/document/d/1wrt5knhx5hRDm4dM0Xp2ufvpmP3uRh0VunGP3M8BljU/edit?usp=sharing
