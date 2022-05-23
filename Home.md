@@ -1,1 +1,1 @@
-Welcome to the AuctiONline wiki!
+# 1. Sessione introduttiva
