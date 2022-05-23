@@ -25,4 +25,4 @@ Produtc backlog - Spreadsheet: https://docs.google.com/spreadsheets/d/1xNRntMoB3
 
 Definizione di DONE: Per noi, una task risulta completata quando il suo funzionamento rispecchia le aspettative definite nel product backlog e nei test cases ad essa riferita, senza comportamenti anomali.
 
-# 3. Sprint #1
+# 3. Sezione Sprint #1
