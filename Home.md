@@ -15,27 +15,27 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 - Heroku: https://auctionline-is2.herokuapp.com/
 
 # 2. Sezione generale
-Organizzazione Repository: La repository sarà suddivisa in due macrocartelle, una dedicata al backend ("app") e una dedicata al frontend ("static"). La cartella static conterrà tutte quei file che saranno esposti dal servizio. Dunque, al suo interno andranno tutte le pagine html, javascript e altre risorse che possono essere visualizzate dagli utenti.
+**Organizzazione Repository:** La repository sarà suddivisa in due macrocartelle, una dedicata al backend ("app") e una dedicata al frontend ("static"). La cartella static conterrà tutte quei file che saranno esposti dal servizio. Dunque, al suo interno andranno tutte le pagine html, javascript e altre risorse che possono essere visualizzate dagli utenti.
 
-Strategia di branching: Per ogni nuova feature dell'app viene creato un nuovo branch dedicato allo sviluppo di quella feature. Ogni membro del team lavora su una determinata feature alla volta ed esegue i commit sul relativo branch. Quando la feature è completa e funzionante viene eseguito un merge col branch master. In questa maniera ci si assicura che il branch master contenga sempre codice pulito e funzionante. Lavorare nel main è permesso esclusivamente per apportare fix minori o aggiustare dimenticanze.
+**Strategia di branching:** Per ogni nuova feature dell'app viene creato un nuovo branch dedicato allo sviluppo di quella feature. Ogni membro del team lavora su una determinata feature alla volta ed esegue i commit sul relativo branch. Quando la feature è completa e funzionante viene eseguito un merge col branch master. In questa maniera ci si assicura che il branch master contenga sempre codice pulito e funzionante. Lavorare nel main è permesso esclusivamente per apportare fix minori o aggiustare dimenticanze.
 
-Product backlog - Milestone #4: https://docs.google.com/document/d/1wrt5knhx5hRDm4dM0Xp2ufvpmP3uRh0VunGP3M8BljU/edit?usp=sharing
+**Product backlog - Milestone #4: https://docs.google.com/document/d/1wrt5knhx5hRDm4dM0Xp2ufvpmP3uRh0VunGP3M8BljU/edit?usp=sharing
 
-Produtc backlog - Spreadsheet: https://docs.google.com/spreadsheets/d/1xNRntMoB34Twm95Axo6KWOY7P-xy3rsSZvKf6YxWNHU/edit?usp=sharing
+**Produtc backlog - Spreadsheet:** https://docs.google.com/spreadsheets/d/1xNRntMoB34Twm95Axo6KWOY7P-xy3rsSZvKf6YxWNHU/edit?usp=sharing
 
-Definizione di DONE: Per noi, una task risulta completata quando il suo funzionamento rispecchia le aspettative definite nel product backlog e nei test cases ad essa riferita, senza comportamenti anomali.
+**Definizione di DONE:** Per noi, una task risulta completata quando il suo funzionamento rispecchia le aspettative definite nel product backlog e nei test cases ad essa riferita, senza comportamenti anomali.
 
 # 3. Sezione Sprint #1
-Goal: L'obbiettivo dello sprint è quello di riuscire a fare un primo deploy del servizio che permetta di svolgere tutte le funzionalità fondamentali individuate in fase di progettazione dell'applicazione. Si prevede dunque di andare a sviluppare la parte dedicata alla gestione degli account (login, logout e registrazione), la parte dedicata al catalogo, la parte dedicata all'inserimento di una nuova asta, la parte dedicata all'aggiunta di un'asta ai preferiti e la parte dedicata alla formulazione di una nuova offerta.
+**Goal:** L'obbiettivo dello sprint è quello di riuscire a fare un primo deploy del servizio che permetta di svolgere tutte le funzionalità fondamentali individuate in fase di progettazione dell'applicazione. Si prevede dunque di andare a sviluppare la parte dedicata alla gestione degli account (login, logout e registrazione), la parte dedicata al catalogo, la parte dedicata all'inserimento di una nuova asta, la parte dedicata all'aggiunta di un'asta ai preferiti e la parte dedicata alla formulazione di una nuova offerta.
 
-Sprint Planning: https://docs.google.com/spreadsheets/d/19yROzCrEE67aefNpHvmjUYj7d-Z3_r-qT4rQtCjVXJ0/edit?usp=sharing
+**Sprint Planning:** https://docs.google.com/spreadsheets/d/19yROzCrEE67aefNpHvmjUYj7d-Z3_r-qT4rQtCjVXJ0/edit?usp=sharing
 
-Sprint Planning - Osservazioni: Data l'inesperienza del team rispetto alla metodologia sprint, il team ha deciso durante il primo Sprint Planning di essere molto conservativo nelle stime dell'effort richiesto dalle varie task. Per suddividere in maniera equa il lavoro tra le due fasi di sprint, si è deciso di cercare di andare a sviluppare in ogni sprint un numero di user stories che richiedo assieme circa la metà dell'effort totale previsto durante il planning. Inoltre, è stato deciso che una volta ultimata una task, viene condivisa a tutto il team in modo da perfezionarla o modificarne alcune parti che non sono ritenute corrette. Ogni membro del team è quindi libero di suggerire idee o di proporre modifiche a parti di codice scritte da altri componenti, con lo scopo di migliorare il più possibile il risultato finale.
+**Sprint Planning - Osservazioni:** Data l'inesperienza del team rispetto alla metodologia sprint, il team ha deciso durante il primo Sprint Planning di essere molto conservativo nelle stime dell'effort richiesto dalle varie task. Per suddividere in maniera equa il lavoro tra le due fasi di sprint, si è deciso di cercare di andare a sviluppare in ogni sprint un numero di user stories che richiedo assieme circa la metà dell'effort totale previsto durante il planning. Inoltre, è stato deciso che una volta ultimata una task, viene condivisa a tutto il team in modo da perfezionarla o modificarne alcune parti che non sono ritenute corrette. Ogni membro del team è quindi libero di suggerire idee o di proporre modifiche a parti di codice scritte da altri componenti, con lo scopo di migliorare il più possibile il risultato finale.
 
-Test cases: https://docs.google.com/spreadsheets/d/16P3GkUq4Zd1a4wzjPU3BfaicUGjCffyFQGyFHjDZzBw/edit?usp=sharing
+**Test cases:** https://docs.google.com/spreadsheets/d/16P3GkUq4Zd1a4wzjPU3BfaicUGjCffyFQGyFHjDZzBw/edit?usp=sharing
 
-Sprint review:
+**Sprint review:**
 
-Product backlog refinement:
+**Product backlog refinement:**
 
-Sprint retrospective:
+**Sprint retrospective:**
