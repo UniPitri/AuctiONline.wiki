@@ -26,7 +26,7 @@ Produtc backlog - Spreadsheet: https://docs.google.com/spreadsheets/d/1xNRntMoB3
 Definizione di DONE: Per noi, una task risulta completata quando il suo funzionamento rispecchia le aspettative definite nel product backlog e nei test cases ad essa riferita, senza comportamenti anomali.
 
 # 3. Sezione Sprint #1
-Goal: L'obbiettivo dello sprint è quello di riuscire a fare un primo deploy del servizio che permetta di svolgere tutte le funzionalità fondamentali individuate in fase di progettazione dell'applicazione.
+Goal: L'obbiettivo dello sprint è quello di riuscire a fare un primo deploy del servizio che permetta di svolgere tutte le funzionalità fondamentali individuate in fase di progettazione dell'applicazione. Si prevede dunque di andare a sviluppare la parte dedicata alla gestione degli account (login, logout e registrazione), la parte dedicata al catalogo, la parte dedicata all'inserimento di una nuova asta, la parte dedicata all'aggiunta di un'asta ai preferiti e la parte dedicata alla formulazione di una nuova offerta.
 
 Sprint Planning: https://docs.google.com/spreadsheets/d/19yROzCrEE67aefNpHvmjUYj7d-Z3_r-qT4rQtCjVXJ0/edit?usp=sharing
 
