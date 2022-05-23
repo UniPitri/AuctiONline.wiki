@@ -36,6 +36,6 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 
 **Sprint review:** Come pianificato durante lo Sprint Planning sono state sviluppate tutte le funzionalità fondamentali dell'applicativo. Nel branch master ora è disponibile una versione dell'applicazione che permette di registrarsi e autenticarsi al sistema, vedere gli articoli messi all'asta, inserire una nuova asta ed offrire per un bene. A questo punto, resta la parte gestionale delle gare d'asta, dunque tutta la parte di aggiornamento dello status delle varie aste e la parte della conferma di acquisto di un prodotto alla fine dell'asta dedicata. Visto l'andamento del primo sprint, si prevede di riuscire a sviluppare tutte le funzionalità rimanenti nel product backlog. Per questo motivo, si prevede di riuscire a migliorare la parte front-end dell'applicazione, visto che il focus principale del primo sprint è stato rivolto verso la parte di back-end.
 
-**Product backlog refinement:** Durante l
+**Product backlog refinement:** Durante la revisione del product backlog non sono emerse molte proposte di modifica. In generale, consideriamo le stime dell'effort e di priorità proposte in precedenza corrette. Tuttavia, è stata individuata la necessità di inserire una nuova user stories riguardante l'assegnazione di un articolo all'utente che ha vinto l'asta, dato che durante la redazione del documento non è stata inserita a causa di una dimenticanza.
 
 **Sprint retrospective:**
