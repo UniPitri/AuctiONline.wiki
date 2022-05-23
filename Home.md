@@ -1,4 +1,4 @@
-# 1. Sessione introduttiva
+# 1. Sezione introduttiva
 **Project:** AuctiONline
 
 **Team members:**
