@@ -26,3 +26,16 @@ Produtc backlog - Spreadsheet: https://docs.google.com/spreadsheets/d/1xNRntMoB3
 Definizione di DONE: Per noi, una task risulta completata quando il suo funzionamento rispecchia le aspettative definite nel product backlog e nei test cases ad essa riferita, senza comportamenti anomali.
 
 # 3. Sezione Sprint #1
+Goal: L'obbiettivo dello sprint è quello di riuscire a fare un primo deploy del servizio che permetta di svolgere tutte le funzionalità fondamentali individuate in fase di progettazione dell'applicazione.
+
+Sprint Planning: https://docs.google.com/spreadsheets/d/19yROzCrEE67aefNpHvmjUYj7d-Z3_r-qT4rQtCjVXJ0/edit?usp=sharing
+
+Sprint Planning - Osservazioni: Data l'inesperienza del team rispetto alla metodologia sprint, il team ha deciso durante il primo Sprint Planning di essere molto conservativo nelle stime dell'effort richiesto dalle varie task. Per suddividere in maniera equa il lavoro tra le due fasi di sprint, si è deciso di cercare di andare a sviluppare in ogni sprint un numero di user stories che richiedo assieme circa la metà dell'effort totale previsto durante il planning. Inoltre, è stato deciso che una volta ultimata una task, viene condivisa a tutto il team in modo da perfezionarla o modificarne alcune parti che non sono ritenute corrette. Ogni membro del team è quindi libero di suggerire idee o di proporre modifiche a parti di codice scritte da altri componenti, con lo scopo di migliorare il più possibile il risultato finale.
+
+Test cases: https://docs.google.com/spreadsheets/d/16P3GkUq4Zd1a4wzjPU3BfaicUGjCffyFQGyFHjDZzBw/edit?usp=sharing
+
+Sprint review:
+
+Product backlog refinement:
+
+Sprint retrospective:
