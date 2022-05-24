@@ -45,4 +45,4 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 
 **Sprint Planning:** https://docs.google.com/spreadsheets/d/1zHElOFi2XLHTeGcQmJcOvHBwx4FRXdiTelDxs57dip8/edit?usp=sharing
 
-**Sprint Planning - Osservazioni:** 
+**Sprint Planning - Osservazioni:** Nello Sprint Planning è stato ribadito che in caso si riesca a concludere le varie task in anticipo con la programmazione prevista, il team si focalizzerà sul migliorare la parte di frontend dell'applicazione. Inoltre, visto i buoni risulati ottenuti nello sprint precedente, si è deciso di continuare a promuovere i momenti di condivisione e confronto quando una task viene ultimata, permettendo a tutti di dare feedback e proporre migliorie.
