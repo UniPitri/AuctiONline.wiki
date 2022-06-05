@@ -46,3 +46,13 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 **Sprint Planning:** https://docs.google.com/spreadsheets/d/1zHElOFi2XLHTeGcQmJcOvHBwx4FRXdiTelDxs57dip8/edit?usp=sharing
 
 **Sprint Planning - Osservazioni:** Durante la discussione si è deciso di congelare la nuova aggiunta del product backlog. Infatti, nel momento dedicato all'individuazione delle varie task è emerso come le funzionalità previste dalla nuova user stories fossero già implictamente previste e gestite in altre user stories individuate all'inizio del progetto. Nello Sprint Planning è stato ribadito che in caso si riesca a concludere le varie task in anticipo con la programmazione prevista, il team si focalizzerà sul migliorare la parte di frontend dell'applicazione. A differenza del precedente Sprint Planning, si è deciso di essere meno conservativi rispetto alle stime dell'effort richiesto dalla varie task. Tuttavia, essendo che in questo nuovo sprint la parte di test richiesta prevede un test automatizzato attraveso l'utilizzo di Jest e Travis CI si è deciso di incrementare l'effort previsto per le varie task di test poichè sono framework e tecnologie nuove a tutto il team. Visto i buoni risulati ottenuti nello sprint precedente, si è deciso di continuare a promuovere i momenti di condivisione e confronto quando una task viene ultimata, permettendo a tutti di dare feedback e proporre migliorie. Per concludere, si è deciso di risolvere il problema riguardo l'organizzazione degli SCRUM meeting, evidenziato nella sezione "Sprint retrospective" dello sprint precedente, identificando un orario comune per tutti i giorni della settimana ed evitando dunque che si crei confusione a causa di orari che variano di giorno in giorno.
+
+**Test cases:** https://docs.google.com/spreadsheets/d/16P3GkUq4Zd1a4wzjPU3BfaicUGjCffyFQGyFHjDZzBw/edit?usp=sharing
+
+**Sprint review:** 
+
+**Product backlog refinement:** 
+
+**Sprint retrospective:** 
+
+# 5. Sezione finale
