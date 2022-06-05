@@ -61,6 +61,7 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 **CI/CD:**
 
 **Stack tecnologico utilizzato:**
+
 Database: 
 * MongoDB
 
