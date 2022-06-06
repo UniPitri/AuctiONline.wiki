@@ -76,6 +76,7 @@ Sviluppo API:
 * Express
 * Multer
 * Mongoose
+* Bcrypt
 
 Documentazione:
 * OpenAPI 3.0
