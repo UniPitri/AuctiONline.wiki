@@ -73,9 +73,13 @@ Sviluppo API:
 * Node.js
 * Express
 * Multer
+* Mongoose
 
 Testing:
 * Jest
+
+Documentazione:
+* OpenAPI 3.0
 
 Frontend:
 * Bootstrap
