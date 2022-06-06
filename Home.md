@@ -1,5 +1,5 @@
 # 1. Sezione introduttiva
-## Project: AuctiONline
+**Project:** AuctiONline
 
 **Team members:**
 * Pietro Ferrari (209538, UniPitri)
