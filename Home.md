@@ -58,6 +58,8 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 # 5. Sezione finale
 **Diagramma infrastrutturale del deploy finale:**
 
+![InfrastrutturaDeploy](https://user-images.githubusercontent.com/66713989/172189993-1ef2b49d-297f-4849-b723-e41019cb3b86.PNG)
+
 **CI/CD:**
 
 Testing --> Jest
