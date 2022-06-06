@@ -89,7 +89,7 @@ Frontend:
 * Bootstrap
 * Toastr
 
-**Conclusioni:** Nel complesso siamo soddisfatti dello sviluppo del progetto e del risultato finale ottenuto. Il team, nonostante qualche problema organizzativo iniziale e di sintonia, è riuscito a lavorare bene, soprattutto grazie ad un quotidiano e costante confronto che più volte ha permesso di superare le criticità emerse durante i due sprint. Visto che già in passato abbiamo avuto la possibilità di lavorare assieme, possiamo dire che l'introduzione della metodologia agile ha sicuramente migliorato la qualità del lavoro svolto, fornendoci un schedule di lavoro decisamente più strutturata rispetto al passato. 
+**Conclusioni:** Nel complesso siamo soddisfatti dello sviluppo del progetto e del risultato finale ottenuto. Il team, nonostante qualche problema organizzativo iniziale e di sintonia, è riuscito a lavorare bene, soprattutto grazie ad un quotidiano e costante confronto che più volte ha permesso di superare le criticità emerse durante i due sprint. Visto che già in passato abbiamo avuto la possibilità di lavorare assieme, possiamo dire che l'introduzione della metodologia agile ha sicuramente migliorato la qualità del lavoro svolto, fornendoci un schedule di lavoro decisamente più strutturata rispetto al passato che ci ha permesso di organizzare meglio il nostro tempo in modo da conciliare con gli impegni che ognuno aveva.
 
 # 6. Note aggiuntive
 
