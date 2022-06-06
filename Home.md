@@ -60,6 +60,8 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 
 **CI/CD:**
 
+Testing --> Jest
+
 Continuous Integration --> GitHub Actions
 
 Continuous Deployment --> Heroku
@@ -74,9 +76,6 @@ Sviluppo API:
 * Express
 * Multer
 * Mongoose
-
-Testing:
-* Jest
 
 Documentazione:
 * OpenAPI 3.0
