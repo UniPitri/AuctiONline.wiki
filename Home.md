@@ -60,7 +60,7 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 
 ![InfrastrutturaDeploy](https://user-images.githubusercontent.com/66713989/172189993-1ef2b49d-297f-4849-b723-e41019cb3b86.PNG)
 
-Come da immagine, durante lo svolgimento del progetto si è deciso di seguire l'infrastruttura proposta ad inizio corso. Per la parte di **Web Front-end** si è utilizzato per la maggiore il framework Bootsrap. Il **Web Service** è stato sviluppato con Node.js e per la parte di **persistent layer** è stato utilizzato MongoDB.
+Come da immagine, durante lo svolgimento del progetto si è deciso di seguire l'infrastruttura proposta ad inizio corso. Per la parte di **Web Front-end** si è utilizzato per la maggiore il framework Bootsrap. Il **Web Service** è stato sviluppato con Node.js e per la parte di **persistent layer** è stato utilizzato MongoDB. Come da richiesta, la fase implementativa è stata portata a termine seguendo la **metodologia Agile SCRUM**.
 
 **CI/CD:**
 
