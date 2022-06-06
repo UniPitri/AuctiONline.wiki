@@ -93,4 +93,4 @@ Frontend:
 
 # 6. Note aggiuntive
 
-**Versioning API:** Dato che la prima release dell'applicazione è coincisa solamente con la fine del secondo sprint, è stato deciso di considerare tutte le API come v1, nonostante le varie modifiche apportate durante le quattro settimane di lavoro. 
+**Versioning API:** Dato che la prima release dell'applicazione è coincisa solamente con la fine del secondo sprint, è stato deciso di considerare tutte le API come v1, nonostante le varie modifiche apportate durante le quattro settimane di lavoro. Dato che ora è disponibile la versione 1.0.0 del servizio, in un ipotetico nuovo sprint le API, in caso di modifica o aggiunta, assumerebbero la versione numero 2.
