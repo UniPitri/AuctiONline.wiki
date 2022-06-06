@@ -72,5 +72,6 @@ Sviluppo API:
 
 Frontend:
 * Bootstrap
+* Toastr
 
 **Conclusioni:**
