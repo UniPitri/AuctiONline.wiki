@@ -90,6 +90,8 @@ Frontend:
 * Toastr
 
 **Conclusioni:** Nel complesso siamo soddisfatti dello sviluppo del progetto e del risultato finale ottenuto. Il team, nonostante qualche problema organizzativo iniziale e di sintonia, è riuscito a lavorare bene, soprattutto grazie ad un quotidiano e costante confronto che più volte ha permesso di superare le criticità emerse durante i due sprint. Visto che già in passato abbiamo avuto la possibilità di lavorare assieme, possiamo dire che l'introduzione della metodologia agile ha sicuramente migliorato la qualità del lavoro svolto, fornendoci un schedule di lavoro decisamente più strutturata rispetto al passato che ci ha permesso di organizzare meglio il lavoro giornaliero da svolgere.
+Nonostante i background e le capacità differenti di ognuno di noi, tutti noi riteniamo che il progetto è stato utile anche a farci conoscere e approfondire le diverse tecnologie e metodologie adoperate durante lo sviluppo del servizio. Infatti, l'intera esperienza del lavoro di gruppo è stata molto formativa, permettendoci di: apprendere al meglio quello che è il mondo Git e di integrarlo ad uno sviluppo agile; imparare ad implementare delle API seguendo lo standard REST; e di approfondire lo sviluppo Front-end mediante l'utilizzo di vari Framework come Bootstrap o Toastr.
+Per il futuro e un ipotetico Sprint #3
 
 # 6. Note aggiuntive
 
