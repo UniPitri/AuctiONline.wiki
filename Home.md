@@ -89,7 +89,7 @@ Frontend:
 * Bootstrap
 * Toastr
 
-**Conclusioni:**
+**Conclusioni:** Nel complesso siamo soddisfatti dello sviluppo del progetto e del risultato finale ottenuto. Il team, nonostante qualche problema organizzativo iniziale, è riuscito a lavorare bene
 
 # 6. Note aggiuntive
 
