@@ -90,3 +90,7 @@ Frontend:
 * Toastr
 
 **Conclusioni:**
+
+# 6. Note aggiuntive
+
+### Versioning API
