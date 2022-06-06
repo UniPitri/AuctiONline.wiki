@@ -60,8 +60,8 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 
 **CI/CD:**
 
-*Continuous Integration* --> GitHub Actions
-*Continuous Deployment* --> Heroku
+Continuous Integration --> GitHub Actions
+Continuous Deployment --> Heroku
 
 **Stack tecnologico utilizzato:**
 
