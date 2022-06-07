@@ -51,7 +51,7 @@ AuctiONline è un servizio web che si occupa di gestire aste. L’applicazione p
 
 **Sprint review:** 
 
-**Product backlog refinement:** 
+**Product backlog refinement:** In linea con quanto emerso nello Sprint Planning dello Sprint #2, è stato deciso di rimuovere la user stories, proposta al termine dello Sprint #1, dedicata all'assegnamento del vincitore di un'asta poichè già implicitamente gestita dal sistema. Durante lo Sprint #2, il team ha deciso anche di modificare l'importanza dell'user stories numero 7 "Utente vede pagina dettaglio asta". Infatti, inizialmente la priorità che era stata assegnata era molto bassa (la seconda più bassa del Product Backlog), tuttavia durante lo sviluppo ci siamo resi conto di come questa user stories fosse fondamentale per sviluppare in maniera più efficiente alcune delle user stories previste durante lo sprint. Per questo motivo, la sua priorità è stata incrementata da 13 a 11.
 
 **Sprint retrospective:** 
 
